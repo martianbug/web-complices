@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cómplices · Dinamización de eventos en Madrid</title>
+<style>
+:root{--bg:#fff8f0;--surface:#ffffff;--text:#2a1b2d;--muted:#6b5a6e;--accent:#e4457a;--accent2:#ffb703;--line:#eadfd5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1220;--surface:#251a2d;--text:#f6ecf5;--muted:#b8a6bb;--accent:#ff6b9d;--accent2:#ffc933;--line:#3a2b44;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a1220;--surface:#251a2d;--text:#f6ecf5;--muted:#b8a6bb;--accent:#ff6b9d;--accent2:#ffc933;--line:#3a2b44;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:-.02em}.logo b{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero{padding:56px 0 64px;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:0 0 18px;letter-spacing:-.03em}
+.hero h1 span{color:var(--accent)}
+.hero p{max-width:620px;margin:0 auto 28px;color:var(--muted);font-size:1.15rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:14px 28px;font:600 1rem inherit;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:var(--text);border:2px solid var(--line);margin-left:8px}
+section{padding:48px 0}
+h2{font-size:1.8rem;margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 28px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.c{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.c h3{margin:0 0 6px;font-size:1.1rem}.c p{margin:0;color:var(--muted);font-size:.97rem}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent2);color:#2a1b2d;font-weight:800;margin-bottom:10px}
+.p.f{border:2px solid var(--accent)}
+.price{font-size:1.5rem;font-weight:800;margin:8px 0}.price small{font-size:.85rem;font-weight:400;color:var(--muted)}
+ul{padding-left:18px;margin:10px 0 0;color:var(--muted);font-size:.95rem}
+form{display:grid;gap:12px;max-width:520px}
+label{font-size:.9rem;color:var(--muted)}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
+.band{background:var(--surface);border-block:1px solid var(--line);text-align:center}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="w">
+<header><div class="logo">Cómplices<b>.</b></div><nav><a href="#como">Cómo funciona</a><a href="#packs">Packs</a><a href="#contacto">Contacto</a></nav></header>
+
+<div class="hero">
+<h1>Tu evento va a ser <span>increíble</span>.<br>Tú solo disfruta.</h1>
+<p>Nos mezclamos entre tus invitados como uno más: rompemos el hielo, movemos la pista y cuidamos que todo salga bien. Tú te despreocupas, nosotros nos encargamos.</p>
+<a class="btn" href="#contacto">Pide tu presupuesto</a><a class="btn o" href="#como">Cómo funciona</a>
+</div>
+
+<section id="como">
+<h2>Invitadxs que hacen que pase</h2>
+<p class="sub">Nadie sabe quiénes somos, todo el mundo nota que estamos.</p>
+<div class="g">
+<div class="c"><div class="n">1</div><h3>Hablamos contigo</h3><p>Nos cuentas cómo es tu gente, qué os gusta y qué no queréis que pase. Sin sorpresas incómodas.</p></div>
+<div class="c"><div class="n">2</div><h3>Nos infiltramos</h3><p>Llegamos como invitadxs más. Presentamos gente, animamos conversaciones y calentamos la pista.</p></div>
+<div class="c"><div class="n">3</div><h3>Controlamos en silencio</h3><p>Coordinamos con DJ, catering y sala: horarios, momentos clave y cualquier imprevisto, sin que lo notes.</p></div>
+<div class="c"><div class="n">4</div><h3>Tú disfrutas</h3><p>Bailas, charlas y vives tu fiesta. Al final, la recuerdas por lo bien que lo pasaste.</p></div>
+</div>
+</section>
+
+<section id="packs">
+<h2>Packs</h2>
+<p class="sub">Precios orientativos (a definir). Cada evento se presupuesta a medida.</p>
+<div class="g">
+<div class="c p"><h3>Cómplice</h3><div class="price">Desde 190 € <small>/ evento</small></div><p>Para cumpleaños y reuniones pequeñas.</p><ul><li>2 invitadxs dinamizadores</li><li>Hasta 3 horas</li><li>Hasta 40 personas</li></ul></div>
+<div class="c p f"><h3>Fiesta total</h3><div class="price">Desde 420 € <small>/ evento</small></div><p>Para bodas, aniversarios y fiestas grandes.</p><ul><li>3-4 invitadxs dinamizadores</li><li>Hasta 5 horas</li><li>Coordinación con DJ y proveedores</li><li>Plan de momentos clave</li></ul></div>
+<div class="c p"><h3>A medida</h3><div class="price">Presupuesto <small>personalizado</small></div><p>Eventos de empresa, despedidas y fiestas temáticas.</p><ul><li>Equipo adaptado</li><li>Dinámicas y juegos</li><li>Reunión previa en la sala</li></ul></div>
+</div>
+</section>
+</div>
+
+<div class="band"><div class="w"><section>
+<h2>¿Para quién es?</h2>
+<p class="sub" style="margin:0">Bodas · Cumpleaños · Despedidas · Aniversarios · Eventos de empresa · Networking y after-works · Cenas y celebraciones · Cualquier evento en Madrid y alrededores</p>
+</section></div></div>
+
+<div class="w">
+<section id="contacto">
+<h2>Cuéntanos tu evento</h2>
+<p class="sub">Te respondemos en menos de 24 horas.</p>
+<form id="f">
+<div><label for="n">Nombre</label><input id="n" required></div>
+<div><label for="t">Tipo de evento</label><select id="t"><option>Boda</option><option>Cumpleaños</option><option>Despedida</option><option>Evento de empresa</option><option>Networking / after-work</option><option>Otro</option></select></div>
+<div><label for="d">Fecha y lugar</label><input id="d" placeholder="Ej. 20 de junio, finca en Torrelodones"></div>
+<div><label for="p">Número aproximado de invitados</label><input id="p" type="number" min="1"></div>
+<div><label for="m">¿Algo que debamos saber?</label><textarea id="m" rows="3"></textarea></div>
+<button class="btn" type="submit">Enviar solicitud</button>
+</form>
+</section>
+<footer>© Cómplices · Madrid · hola@complices.net · 664 234 926</footer>
+</div>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var g=function(i){return document.getElementById(i).value};
+var body='Nombre: '+g('n')+'\nEvento: '+g('t')+'\nFecha y lugar: '+g('d')+'\nInvitados: '+g('p')+'\nNotas: '+g('m');
+window.location.href='mailto:hola@complices.net?subject='+encodeURIComponent('Solicitud de presupuesto: '+g('t'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
