@@ -1,0 +1,429 @@
+/* ============================================================
+   TEXTOS DE LA WEB · edita aquí, en español (es) y en inglés (en)
+   - Cada bloque tiene una clave y sus dos idiomas, uno bajo el otro.
+   - Puedes usar etiquetas HTML: <span>…</span>, <br>, <b>…</b>.
+   - Si el texto lleva comillas dobles ("), escríbelas como \" o usa « » y ’.
+   - {mail} y {tel} se sustituyen por los datos de CONTACTO.
+   - No cambies las claves (lo que va antes de los dos puntos).
+   ============================================================ */
+
+var CONTACTO = { mail: "hola@tuscomplices.es", tel: "664 234 926" };
+
+var TEXTOS = {
+
+  /* ---------- Navegación ---------- */
+  "inicio": {
+    es: "Inicio",
+    en: "Home"
+  },
+  "el_servicio": {
+    es: "El servicio",
+    en: "The service"
+  },
+  "contacto": {
+    es: "Contacto",
+    en: "Contact"
+  },
+
+  /* ---------- Portada ---------- */
+  "tu_evento_va_a": {
+    es: "Tu evento va a ser <span>increíble</span>.<br>Tú solo disfruta.",
+    en: "Your event is going to be <span>amazing</span>.<br>You just enjoy it."
+  },
+  "nos_mezclamos_entre_tus": {
+    es: "Nos mezclamos entre tus invitados como uno más: rompemos el hielo, creamos dinámicas espontáneas. Cuidamos que todo salga bien. Tú te despreocupas, nosotros nos encargamos.",
+    en: "We blend in with your guests like any other: we break the ice and create spontaneous dynamics. We make sure everything goes smoothly. You relax, we take care of it."
+  },
+  "pide_tu_presupuesto": {
+    es: "Pide tu presupuesto",
+    en: "Get a quote"
+  },
+  "ver_el_servicio": {
+    es: "Ver el servicio",
+    en: "See the service"
+  },
+
+  /* ---------- Inicio · Invitadxs que hacen que pase (4 pasos) ---------- */
+  "invitadxs_que_hacen_que": {
+    es: "Invitadxs que hacen que todo ocurra",
+    en: "Guests who make it happen"
+  },
+  "nadie_sabe_quienes_somos": {
+    es: "Nadie sabe quiénes somos, todo el mundo nota que estamos.",
+    en: "Nobody knows who we are; everyone notices we’re there."
+  },
+  "hablamos_contigo": {
+    es: "Hablamos contigo",
+    en: "We talk with you"
+  },
+  "nos_cuentas_como_es": {
+    es: "Nos cuentas cómo es tu gente, qué os gusta y qué no queréis que pase. Sin sorpresas incómodas.",
+    en: "You tell us about your people, what you like and what you don’t want to happen. No awkward surprises."
+  },
+  "nos_infiltramos": {
+    es: "Nos infiltramos",
+    en: "We blend in"
+  },
+  "llegamos_como_invitadxs_mas": {
+    es: "Llegamos como unos invitadxs más. Presentamos gente, animamos las conversaciones y hacemos que todo funcione.",
+    en: "We arrive as regular guests. We introduce people, spark conversations and warm up the dance floor."
+  },
+  "controlamos_en_silencio": {
+    es: "Controlamos en silencio",
+    en: "We keep watch quietly"
+  },
+  "coordinamos_con_dj_catering": {
+    es: "Coordinamos con DJ, catering y sala: horarios, momentos clave y cualquier imprevisto, sin que nadie lo note.",
+    en: "We coordinate with the DJ, caterer and venue: timings, key moments and any surprise, without you noticing."
+  },
+  "tu_disfrutas": {
+    es: "Tú disfrutas",
+    en: "You enjoy"
+  },
+  "bailas_charlas_y_vives": {
+    es: "Bailas, charlas y vives tu evento. Al final, lo recuerdas por lo bien que lo pasaste.",
+    en: "You dance, chat and live your event. Afterwards, you remember how great it was."
+  },
+
+  /* ---------- Inicio · Packs ---------- */
+  "precios_orientativos_a_definir": {
+    es: "Precios orientativos (a definir). Cada evento se presupuesta a medida.",
+    en: "Indicative prices (to be defined). Each event is quoted individually."
+  },
+  "desde_190": {
+    es: "Desde 190 €",
+    en: "From €190"
+  },
+  "evento": {
+    es: "/ evento",
+    en: "/ event"
+  },
+  "para_cumpleanos_y_reuniones": {
+    es: "Para cumpleaños y reuniones pequeñas.",
+    en: "For birthdays and small gatherings."
+  },
+  "2_invitadxs_dinamizadores": {
+    es: "2 invitadxs dinamizadores",
+    en: "2 guest animators"
+  },
+  "hasta_3_horas": {
+    es: "Hasta 3 horas",
+    en: "Up to 3 hours"
+  },
+  "hasta_40_personas": {
+    es: "Hasta 40 personas",
+    en: "Up to 40 people"
+  },
+  "evento_total": {
+    es: "Evento total",
+    en: "Full event"
+  },
+  "desde_420": {
+    es: "Desde 420 €",
+    en: "From €420"
+  },
+  "evento_2": {
+    es: "/ evento",
+    en: "/ event"
+  },
+  "para_bodas_aniversarios_y": {
+    es: "Para bodas, aniversarios y eventos grandes.",
+    en: "For weddings, anniversaries and large events."
+  },
+  "3_4_invitadxs_dinamizadores": {
+    es: "3-4 invitadxs dinamizadores",
+    en: "3–4 guest animators"
+  },
+  "hasta_5_horas": {
+    es: "Hasta 5 horas",
+    en: "Up to 5 hours"
+  },
+  "coordinacion_con_dj_y": {
+    es: "Coordinación con DJ y proveedores",
+    en: "Coordination with DJ and suppliers"
+  },
+  "plan_de_momentos_clave": {
+    es: "Plan de momentos clave",
+    en: "Key-moments plan"
+  },
+  "a_medida": {
+    es: "A medida",
+    en: "Tailor-made"
+  },
+  "presupuesto_personalizado": {
+    es: "Presupuesto personalizado",
+    en: "Custom quote"
+  },
+  "eventos_de_empresa_despedidas": {
+    es: "Eventos de empresa, despedidas y celebraciones temáticas.",
+    en: "Corporate events, bachelor/bachelorette parties and themed celebrations."
+  },
+  "equipo_adaptado": {
+    es: "Equipo adaptado",
+    en: "Tailored team"
+  },
+  "dinamicas_y_juegos": {
+    es: "Dinámicas y juegos",
+    en: "Activities and games"
+  },
+  "reunion_previa_en_la": {
+    es: "Reunión previa en la sala",
+    en: "Pre-event visit to the venue"
+  },
+
+  /* ---------- Inicio · ¿Para quién es? ---------- */
+  "para_quien_es": {
+    es: "¿Para quién es?",
+    en: "Who is it for?"
+  },
+  "cualquier_evento_en_madrid": {
+    es: "Cualquier evento en Madrid y alrededores.",
+    en: "Any event in Madrid and surroundings."
+  },
+  "bodas": {
+    es: "Bodas",
+    en: "Weddings"
+  },
+  "cumpleanos": {
+    es: "Cumpleaños",
+    en: "Birthdays"
+  },
+  "despedidas": {
+    es: "Despedidas",
+    en: "Bachelor &amp; bachelorette parties"
+  },
+  "aniversarios_y_celebraciones": {
+    es: "Aniversarios y celebraciones",
+    en: "Anniversaries &amp; celebrations"
+  },
+  "eventos_de_empresa": {
+    es: "Eventos de empresa",
+    en: "Corporate events"
+  },
+  "networking_y_after_works": {
+    es: "Networking y after-works",
+    en: "Networking &amp; after-works"
+  },
+
+  /* ---------- El servicio · Opciones ---------- */
+  "el_servicio_2": {
+    es: "El servicio",
+    en: "The service"
+  },
+  "elige_solo_lo_que": {
+    es: "Elige solo lo que quieras: tú decides la intensidad.",
+    en: "Choose only what you want: you decide the intensity."
+  },
+  "celestinaje_de_parejas_afines": {
+    es: "Celestinaje de parejas afines",
+    en: "Matchmaking for kindred spirits"
+  },
+  "detectamos_invitadxs_con_intereses": {
+    es: "Detectamos invitadxs con intereses en común y los presentamos con un pretexto natural: un juego, un brindis, una charla en la barra.",
+    en: "We spot guests with shared interests and introduce them naturally: a game, a toast, a chat at the bar."
+  },
+  "solo_si_hay_interes": {
+    es: "Solo si hay interés mutuo, sin presionar. Tú nos dices a quién no emparejar.",
+    en: "Only with mutual interest, never pushy. You tell us who not to match."
+  },
+  "cotilleo_complice": {
+    es: "Cotilleo cómplice",
+    en: "Friendly gossip"
+  },
+  "lanzamos_rumores_ligeros_y": {
+    es: "Lanzamos rumores ligeros y divertidos que dan tema de conversación: «dicen que el primo del novio fue el mejor bailarín de su promoción».",
+    en: "We drop light, funny rumours that spark conversation: “they say the groom’s cousin was the best dancer of his class”."
+  },
+  "siempre_positivo_y_acordado": {
+    es: "Siempre positivo y acordado contigo. Nada que hiera, exponga o genere conflicto.",
+    en: "Always positive and agreed with you. Nothing hurtful, exposing or conflictive."
+  },
+  "humor_y_buen_rollo": {
+    es: "Humor y buen rollo",
+    en: "Humour and good vibes"
+  },
+  "chistes_anecdotas_y_comentarios": {
+    es: "Chistes, anécdotas y comentarios que alegran los corrillos y rompen el hielo.",
+    en: "Jokes, anecdotes and remarks that lift every circle and break the ice."
+  },
+  "adaptado_a_vuestro_humor": {
+    es: "Adaptado a vuestro humor y a los temas vetados. Reímos con la gente, nunca de ella.",
+    en: "Tailored to your humour and banned topics. We laugh with people, never at them."
+  },
+  "que_nadie_se_quede": {
+    es: "Que nadie se quede fuera",
+    en: "Nobody left out"
+  },
+  "incluimos_a_quien_esta": {
+    es: "Incluimos a quien está solo o es más tímido: corros pequeños, un rol cómodo, un tema fácil.",
+    en: "We include anyone who is alone or shy: small circles, a comfortable role, an easy topic."
+  },
+  "sin_forzar_quien_prefiere": {
+    es: "Sin forzar: quien prefiere observar, observa.",
+    en: "Never forced: if someone prefers to watch, they watch."
+  },
+  "radar_de_tension": {
+    es: "Radar de tensión",
+    en: "Tension radar"
+  },
+  "detectamos_conversaciones_que_se": {
+    es: "Detectamos conversaciones que se calientan (política, familia, alcohol) y las destensamos con un cambio de tema, humor o una excusa para mover a alguien.",
+    en: "We spot heated conversations (politics, family, alcohol) and defuse them with a change of topic, humour or an excuse to move someone."
+  },
+  "si_es_algo_serio": {
+    es: "Si es algo serio, avisamos discretamente a quien tú designes.",
+    en: "If it’s serious, we discreetly alert whoever you appoint."
+  },
+
+  /* ---------- El servicio · Cómo trabajamos ---------- */
+  "como_trabajamos": {
+    es: "Cómo trabajamos",
+    en: "How we work"
+  },
+  "reunion_previa_20_30": {
+    es: "Reunión previa (20-30 min)",
+    en: "Pre-event meeting (20–30 min)"
+  },
+  "hablamos_del_ambiente_que": {
+    es: "Hablamos del ambiente que quieres, cómo son tus invitados, qué grupos no se conocen y dónde puede haber tensiones.",
+    en: "We talk about the atmosphere you want, your guests, which groups don’t know each other and where tension might arise."
+  },
+  "eliges_tu_menu": {
+    es: "Eliges tu menú",
+    en: "You choose your menu"
+  },
+  "elegimos_contigo_los_servicios": {
+    es: "Elegimos contigo los servicios de arriba y su intensidad.",
+    en: "We pick the services above and their intensity together."
+  },
+  "pacto_de_limites": {
+    es: "Pacto de límites",
+    en: "Agreed limits"
+  },
+  "fijamos_por_escrito_a": {
+    es: "Fijamos por escrito a quién no emparejar, de qué no bromear y qué cotilleos te parecen bien.",
+    en: "We agree in writing who not to match, what not to joke about and which gossip is fine."
+  },
+  "logistica_y_presentacion": {
+    es: "Logística y presentación",
+    en: "Logistics and cover story"
+  },
+  "horarios_dj_catering_persona": {
+    es: "Horarios, DJ, catering, persona de contacto y cómo nos presentamos al resto de invitados.",
+    en: "Timings, DJ, catering, contact person and how we introduce ourselves to the other guests."
+  },
+  "propuesta": {
+    es: "Propuesta",
+    en: "Proposal"
+  },
+  "te_enviamos_el_mismo": {
+    es: "Te enviamos el mismo día un presupuesto con lo elegido.",
+    en: "We send you a quote the same day with your choices."
+  },
+  "pide_tu_presupuesto_2": {
+    es: "Pide tu presupuesto",
+    en: "Get a quote"
+  },
+
+  /* ---------- Formulario de contacto ---------- */
+  "cuentanos_tu_evento": {
+    es: "Cuéntanos tu evento",
+    en: "Tell us about your event"
+  },
+  "te_respondemos_en_menos": {
+    es: "Te respondemos en menos de 24 horas.",
+    en: "We’ll reply within 24 hours."
+  },
+  "nombre": {
+    es: "Nombre",
+    en: "Name"
+  },
+  "tu_correo": {
+    es: "Tu correo",
+    en: "Your email"
+  },
+  "telefono_opcional": {
+    es: "Teléfono (opcional)",
+    en: "Phone (optional)"
+  },
+  "tipo_de_evento": {
+    es: "Tipo de evento",
+    en: "Type of event"
+  },
+  "boda": {
+    es: "Boda",
+    en: "Wedding"
+  },
+  "cumpleanos_2": {
+    es: "Cumpleaños",
+    en: "Birthday"
+  },
+  "despedida": {
+    es: "Despedida",
+    en: "Bachelor/bachelorette party"
+  },
+  "aniversario_o_celebracion": {
+    es: "Aniversario o celebración",
+    en: "Anniversary or celebration"
+  },
+  "evento_de_empresa": {
+    es: "Evento de empresa",
+    en: "Corporate event"
+  },
+  "networking_after_work": {
+    es: "Networking / after-work",
+    en: "Networking / after-work"
+  },
+  "otro": {
+    es: "Otro",
+    en: "Other"
+  },
+  "fecha_y_lugar": {
+    es: "Fecha y lugar",
+    en: "Date and place"
+  },
+  "numero_aproximado_de_invitados": {
+    es: "Número aproximado de invitados",
+    en: "Approximate number of guests"
+  },
+  "algo_que_debamos_saber": {
+    es: "¿Algo que debamos saber?",
+    en: "Anything we should know?"
+  },
+  "enviar_solicitud": {
+    es: "Enviar solicitud",
+    en: "Send request"
+  },
+
+  /* ---------- Otros textos ---------- */
+  "titulo": {
+    es: "Cómplices · Dinamización de eventos en Madrid",
+    en: "Cómplices · Event animation in Madrid"
+  },
+  "ejemplo_fecha": {
+    es: "20 de junio, finca en Torrelodones",
+    en: "June 20, estate in Torrelodones"
+  },
+  "pie": {
+    es: "© Cómplices · Madrid · {mail} · {tel}",
+    en: "© Cómplices · Madrid · {mail} · {tel}"
+  },
+
+  /* ---------- Mensajes del formulario ---------- */
+  "msg_enviando": {
+    es: "Enviando…",
+    en: "Sending…"
+  },
+  "msg_ok": {
+    es: "¡Recibido! Te respondemos en menos de 24 horas.",
+    en: "Received! We’ll reply within 24 hours."
+  },
+  "msg_error": {
+    es: "No se ha podido enviar el mensaje. Inténtalo de nuevo o escríbenos a {mail} o llama al {tel}.",
+    en: "We couldn’t send your message. Please try again, or write to {mail} or call {tel}."
+  },
+  "msg_requerido": {
+    es: "Rellena tu nombre y un correo válido.",
+    en: "Please enter your name and a valid email."
+  },
+};
