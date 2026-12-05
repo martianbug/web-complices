@@ -436,10 +436,7 @@ var TEXTOS = {
     es: "Eventos que se recuerdan por lo bien que lo pasó todo el mundo.",
     en: "Events remembered for how much everyone enjoyed them."
   },
-  "resenas_aviso": {
-    es: "Reseñas de ejemplo: sustitúyelas por opiniones reales de clientes (con su permiso) antes de publicar.",
-    en: "Sample reviews: replace them with real client opinions (with their permission) before publishing."
-  },
+
   "resena1_texto": {
     es: "Mis dos familias no se conocían de nada y acabaron bailando juntas. Yo ni me enteré de que estaban organizando la mezcla: solo disfruté de mi boda.",
     en: "Our two families barely knew each other and ended up dancing together. I never noticed the mixing being organised: I just enjoyed my wedding."
