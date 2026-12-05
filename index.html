@@ -47,6 +47,10 @@ input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px soli
 form .btn{justify-self:center}.hp{position:absolute;left:-9999px}
 #st{max-width:520px;margin:14px auto 0;padding:12px 16px;border-radius:10px;display:none;text-align:left}
 #st.ok{display:block;background:#e6f6ea;color:#14532d}#st.er{display:block;background:#fdeaea;color:#7f1d1d;border:1px solid #f5b5b5}
+.aviso{display:inline-block;background:#fff3cd;color:#664d03;border-radius:10px;padding:8px 14px;font-size:.88rem;margin:0 0 18px}.aviso:empty{display:none}
+.rv{margin:0;display:flex;flex-direction:column;gap:16px}.rv blockquote{margin:0;font-style:italic;line-height:1.55}.rv blockquote::before{content:"“";color:var(--ac);font-size:2.2rem;line-height:.5;display:block;margin-bottom:10px;font-style:normal}
+.rv figcaption{display:flex;gap:12px;align-items:center;margin-top:auto}.rv strong{display:block}.rv small{display:block;color:var(--mu)}
+.av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--ac2));overflow:hidden;position:relative;flex:none}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 [hidden]{display:none!important}
 </style>
@@ -139,6 +143,16 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 </form>
 <div id="st" role="alert"></div>
 </section></div></div>
+
+<section><div class="w"><h2 data-t="resenas_titulo"></h2>
+<p class="sub" data-t="resenas_sub"></p>
+<p class="aviso" data-t="resenas_aviso"></p>
+<!-- Fotos de clientes: img/cliente1.jpg, cliente2.jpg, cliente3.jpg (solo con su permiso) -->
+<div class="g">
+<figure class="c rv"><blockquote data-t="resena1_texto"></blockquote><figcaption><span class="av"><img src="img/cliente1.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span><strong data-t="resena1_nombre"></strong><small data-t="resena1_detalle"></small></span></figcaption></figure>
+<figure class="c rv"><blockquote data-t="resena2_texto"></blockquote><figcaption><span class="av"><img src="img/cliente2.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span><strong data-t="resena2_nombre"></strong><small data-t="resena2_detalle"></small></span></figcaption></figure>
+<figure class="c rv"><blockquote data-t="resena3_texto"></blockquote><figcaption><span class="av"><img src="img/cliente3.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span><strong data-t="resena3_nombre"></strong><small data-t="resena3_detalle"></small></span></figcaption></figure>
+</div></div></section>
 
 <footer data-t="pie"></footer>
 

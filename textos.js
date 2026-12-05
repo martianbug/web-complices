@@ -45,7 +45,7 @@ var TEXTOS = {
 
   /* ---------- Inicio · Invitadxs que hacen que pase (4 pasos) ---------- */
   "invitadxs_que_hacen_que": {
-    es: "Invitadxs que hacen que todo ocurra",
+    es: "Invitadxs que hacen que pase",
     en: "Guests who make it happen"
   },
   "nadie_sabe_quienes_somos": {
@@ -65,7 +65,7 @@ var TEXTOS = {
     en: "We blend in"
   },
   "llegamos_como_invitadxs_mas": {
-    es: "Llegamos como unos invitadxs más. Presentamos gente, animamos las conversaciones y hacemos que todo funcione.",
+    es: "Llegamos como invitadxs más. Presentamos gente, animamos conversaciones y calentamos la pista.",
     en: "We arrive as regular guests. We introduce people, spark conversations and warm up the dance floor."
   },
   "controlamos_en_silencio": {
@@ -73,7 +73,7 @@ var TEXTOS = {
     en: "We keep watch quietly"
   },
   "coordinamos_con_dj_catering": {
-    es: "Coordinamos con DJ, catering y sala: horarios, momentos clave y cualquier imprevisto, sin que nadie lo note.",
+    es: "Coordinamos con DJ, catering y sala: horarios, momentos clave y cualquier imprevisto, sin que lo notes.",
     en: "We coordinate with the DJ, caterer and venue: timings, key moments and any surprise, without you noticing."
   },
   "tu_disfrutas": {
@@ -425,5 +425,55 @@ var TEXTOS = {
   "msg_requerido": {
     es: "Rellena tu nombre y un correo válido.",
     en: "Please enter your name and a valid email."
+  },
+
+  /* ---------- Reseñas (ejemplo: sustituir por reales) ---------- */
+  "resenas_titulo": {
+    es: "Lo que dicen nuestros clientes de nosotros",
+    en: "What our clients say about us"
+  },
+  "resenas_sub": {
+    es: "Eventos que se recuerdan por lo bien que lo pasó todo el mundo.",
+    en: "Events remembered for how much everyone enjoyed them."
+  },
+  "resenas_aviso": {
+    es: "Reseñas de ejemplo: sustitúyelas por opiniones reales de clientes (con su permiso) antes de publicar.",
+    en: "Sample reviews: replace them with real client opinions (with their permission) before publishing."
+  },
+  "resena1_texto": {
+    es: "Mis dos familias no se conocían de nada y acabaron bailando juntas. Yo ni me enteré de que estaban organizando la mezcla: solo disfruté de mi boda.",
+    en: "Our two families barely knew each other and ended up dancing together. I never noticed the mixing being organised: I just enjoyed my wedding."
+  },
+  "resena1_nombre": {
+    es: "Lucía M.",
+    en: "Lucía M."
+  },
+  "resena1_detalle": {
+    es: "Boda · Torrelodones",
+    en: "Wedding · Torrelodones"
+  },
+  "resena2_texto": {
+    es: "Temíamos la típica cena de empresa incómoda. Esta vez hasta los de contabilidad se soltaron, y nadie sospechó nada.",
+    en: "We dreaded the usual awkward company dinner. This time even accounting loosened up, and nobody suspected a thing."
+  },
+  "resena2_nombre": {
+    es: "Carlos R.",
+    en: "Carlos R."
+  },
+  "resena2_detalle": {
+    es: "Evento de empresa · Madrid",
+    en: "Corporate event · Madrid"
+  },
+  "resena3_texto": {
+    es: "Mi prima tímida acabó siendo el alma de la despedida. Mis amigas siguen jurando que eran invitadas de verdad.",
+    en: "My shy cousin ended up as the life of the party. My friends still swear they were real guests."
+  },
+  "resena3_nombre": {
+    es: "Marta S.",
+    en: "Marta S."
+  },
+  "resena3_detalle": {
+    es: "Despedida de soltera · Madrid",
+    en: "Bachelorette party · Madrid"
   },
 };
