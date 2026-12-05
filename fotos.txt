@@ -1,0 +1,6 @@
+bodas.jpg, 
+cumpleanos.jpg, 
+despedidas.jpg,
+aniversarios.jpg, 
+empresa.jpg 
+afterwork.jpg

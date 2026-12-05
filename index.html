@@ -4,99 +4,176 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cómplices · Dinamización de eventos en Madrid</title>
+<meta name="description" content="Invitadxs infiltrados que dinamizan tu evento en Madrid. Tú disfrutas, nosotros nos encargamos.">
 <style>
-:root{--bg:#fff8f0;--surface:#ffffff;--text:#2a1b2d;--muted:#6b5a6e;--accent:#e4457a;--accent2:#ffb703;--line:#eadfd5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1220;--surface:#251a2d;--text:#f6ecf5;--muted:#b8a6bb;--accent:#ff6b9d;--accent2:#ffc933;--line:#3a2b44;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1a1220;--surface:#251a2d;--text:#f6ecf5;--muted:#b8a6bb;--accent:#ff6b9d;--accent2:#ffc933;--line:#3a2b44;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root{--bg:#fff8f0;--sf:#fff;--tx:#2a1b2d;--mu:#6b5a6e;--ac:#e4457a;--ac2:#ffb703;--ln:#eadfd5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1220;--sf:#251a2d;--tx:#f6ecf5;--mu:#b8a6bb;--ac:#ff6b9d;--ac2:#ffc933;--ln:#3a2b44;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .w{max-width:960px;margin:0 auto;padding:0 20px}
-header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:1.3rem;letter-spacing:-.02em}.logo b{color:var(--accent)}
-nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
-.hero{padding:56px 0 64px;text-align:center}
-.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:0 0 18px;letter-spacing:-.03em}
-.hero h1 span{color:var(--accent)}
-.hero p{max-width:620px;margin:0 auto 28px;color:var(--muted);font-size:1.15rem}
-.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:14px 28px;font:600 1rem inherit;text-decoration:none;cursor:pointer}
-.btn.o{background:transparent;color:var(--text);border:2px solid var(--line);margin-left:8px}
-section{padding:48px 0}
-h2{font-size:1.8rem;margin:0 0 8px;letter-spacing:-.02em}
-.sub{color:var(--muted);margin:0 0 28px}
+header{padding:16px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-weight:800;font-size:1.3rem}.logo b{color:var(--ac)}
+nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav a,nav button{color:var(--mu);text-decoration:none;font:600 .95rem inherit;padding:6px 12px;border-radius:999px;border:0;background:none;cursor:pointer}
+nav a.on{background:var(--sf);color:var(--tx);box-shadow:0 0 0 1px var(--ln)}
+nav button{border:2px solid var(--ln);color:var(--tx)}
+.hero{padding:48px 0 56px;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.1;margin:0 0 16px;letter-spacing:-.03em}
+.hero h1 span{color:var(--ac)}.hero p{max-width:620px;margin:0 auto 26px;color:var(--mu);font-size:1.12rem}
+.btn{display:inline-block;background:var(--ac);color:#fff;border:0;border-radius:999px;padding:13px 26px;font:600 1rem inherit;text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:var(--tx);border:2px solid var(--ln);margin-left:8px}
+section{padding:40px 0}h2{font-size:1.75rem;margin:0 0 6px;letter-spacing:-.02em}.sub{color:var(--mu);margin:0 0 24px}
 .g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.c{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
-.c h3{margin:0 0 6px;font-size:1.1rem}.c p{margin:0;color:var(--muted);font-size:.97rem}
-.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent2);color:#2a1b2d;font-weight:800;margin-bottom:10px}
-.p.f{border:2px solid var(--accent)}
-.price{font-size:1.5rem;font-weight:800;margin:8px 0}.price small{font-size:.85rem;font-weight:400;color:var(--muted)}
-ul{padding-left:18px;margin:10px 0 0;color:var(--muted);font-size:.95rem}
-form{display:grid;gap:12px;max-width:520px}
-label{font-size:.9rem;color:var(--muted)}
-input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
-.band{background:var(--surface);border-block:1px solid var(--line);text-align:center}
-footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
+.c{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:20px}
+.c h3{margin:0 0 6px;font-size:1.08rem}.c p{margin:0;color:var(--mu);font-size:.96rem}
+.c em{display:block;margin-top:10px;font-size:.88rem;color:var(--mu);font-style:normal;border-top:1px dashed var(--ln);padding-top:8px}
+.n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ac2);color:#2a1b2d;font-weight:800;margin-bottom:8px}
+.f{border:2px solid var(--ac)}.pr{font-size:1.45rem;font-weight:800;margin:6px 0}.pr small{font-size:.85rem;font-weight:400;color:var(--mu)}
+ul{padding-left:18px;margin:8px 0 0;color:var(--mu);font-size:.94rem}
+.ph{margin:0;position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--g);display:grid;place-items:end start}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:relative;color:#fff;font-weight:700;padding:30px 14px 12px;width:100%;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.cr{font-size:.78rem;color:var(--mu);margin-top:10px}
+.contact{text-align:center;background:var(--sf);border-block:1px solid var(--ln)}
+form{display:grid;gap:12px;max-width:520px;margin:0 auto;text-align:left}
+label{font-size:.9rem;color:var(--mu)}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit}
+form .btn{justify-self:center}.hp{position:absolute;left:-9999px}
+#st{max-width:520px;margin:14px auto 0;padding:12px 16px;border-radius:10px;display:none;text-align:left}
+#st.ok{display:block;background:#e6f6ea;color:#14532d}#st.er{display:block;background:#fdeaea;color:#7f1d1d;border:1px solid #f5b5b5}
+footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<div class="w">
-<header><div class="logo">Cómplices<b>.</b></div><nav><a href="#como">Cómo funciona</a><a href="#packs">Packs</a><a href="#contacto">Contacto</a></nav></header>
+<div class="w"><header>
+<div class="logo">Cómplices<b>.</b></div>
+<nav>
+<a href="#inicio" data-v="inicio" data-en="Home">Inicio</a>
+<a href="#servicio" data-v="servicio" data-en="The service">El servicio</a>
+<a href="#contacto" data-en="Contact">Contacto</a>
+<button id="lb" type="button" aria-label="Language">EN</button>
+</nav></header></div>
 
+<main>
+<div id="v-inicio" data-view="inicio"><div class="w">
 <div class="hero">
-<h1>Tu evento va a ser <span>increíble</span>.<br>Tú solo disfruta.</h1>
-<p>Nos mezclamos entre tus invitados como uno más: rompemos el hielo, movemos la pista y cuidamos que todo salga bien. Tú te despreocupas, nosotros nos encargamos.</p>
-<a class="btn" href="#contacto">Pide tu presupuesto</a><a class="btn o" href="#como">Cómo funciona</a>
+<h1 data-en="Your event is going to be <span>amazing</span>.<br>You just enjoy it.">Tu evento va a ser <span>increíble</span>.<br>Tú solo disfruta.</h1>
+<p data-en="We blend in with your guests like any other: we break the ice, get the dance floor going and make sure everything goes smoothly. You relax, we take care of it.">Nos mezclamos entre tus invitados como uno más: rompemos el hielo, movemos la pista y cuidamos que todo salga bien. Tú te despreocupas, nosotros nos encargamos.</p>
+<a class="btn" href="#contacto" data-en="Get a quote">Pide tu presupuesto</a><a class="btn o" href="#servicio" data-en="See the service">Ver el servicio</a>
 </div>
 
-<section id="como">
-<h2>Invitadxs que hacen que pase</h2>
-<p class="sub">Nadie sabe quiénes somos, todo el mundo nota que estamos.</p>
+<section><h2 data-en="Guests who make it happen">Invitadxs que hacen que pase</h2>
+<p class="sub" data-en="Nobody knows who we are; everyone notices we’re there.">Nadie sabe quiénes somos, todo el mundo nota que estamos.</p>
 <div class="g">
-<div class="c"><div class="n">1</div><h3>Hablamos contigo</h3><p>Nos cuentas cómo es tu gente, qué os gusta y qué no queréis que pase. Sin sorpresas incómodas.</p></div>
-<div class="c"><div class="n">2</div><h3>Nos infiltramos</h3><p>Llegamos como invitadxs más. Presentamos gente, animamos conversaciones y calentamos la pista.</p></div>
-<div class="c"><div class="n">3</div><h3>Controlamos en silencio</h3><p>Coordinamos con DJ, catering y sala: horarios, momentos clave y cualquier imprevisto, sin que lo notes.</p></div>
-<div class="c"><div class="n">4</div><h3>Tú disfrutas</h3><p>Bailas, charlas y vives tu fiesta. Al final, la recuerdas por lo bien que lo pasaste.</p></div>
-</div>
-</section>
+<div class="c"><div class="n">1</div><h3 data-en="We talk with you">Hablamos contigo</h3><p data-en="You tell us about your people, what you like and what you don’t want to happen. No awkward surprises.">Nos cuentas cómo es tu gente, qué os gusta y qué no queréis que pase. Sin sorpresas incómodas.</p></div>
+<div class="c"><div class="n">2</div><h3 data-en="We blend in">Nos infiltramos</h3><p data-en="We arrive as regular guests. We introduce people, spark conversations and warm up the dance floor.">Llegamos como invitadxs más. Presentamos gente, animamos conversaciones y calentamos la pista.</p></div>
+<div class="c"><div class="n">3</div><h3 data-en="We keep watch quietly">Controlamos en silencio</h3><p data-en="We coordinate with the DJ, caterer and venue: timings, key moments and any surprise, without you noticing.">Coordinamos con DJ, catering y sala: horarios, momentos clave y cualquier imprevisto, sin que lo notes.</p></div>
+<div class="c"><div class="n">4</div><h3 data-en="You enjoy">Tú disfrutas</h3><p data-en="You dance, chat and live your event. Afterwards, you remember how great it was.">Bailas, charlas y vives tu evento. Al final, lo recuerdas por lo bien que lo pasaste.</p></div>
+</div></section>
 
-<section id="packs">
-<h2>Packs</h2>
-<p class="sub">Precios orientativos (a definir). Cada evento se presupuesta a medida.</p>
+<section><h2>Packs</h2>
+<p class="sub" data-en="Indicative prices (to be defined). Each event is quoted individually.">Precios orientativos (a definir). Cada evento se presupuesta a medida.</p>
 <div class="g">
-<div class="c p"><h3>Cómplice</h3><div class="price">Desde 190 € <small>/ evento</small></div><p>Para cumpleaños y reuniones pequeñas.</p><ul><li>2 invitadxs dinamizadores</li><li>Hasta 3 horas</li><li>Hasta 40 personas</li></ul></div>
-<div class="c p f"><h3>Fiesta total</h3><div class="price">Desde 420 € <small>/ evento</small></div><p>Para bodas, aniversarios y fiestas grandes.</p><ul><li>3-4 invitadxs dinamizadores</li><li>Hasta 5 horas</li><li>Coordinación con DJ y proveedores</li><li>Plan de momentos clave</li></ul></div>
-<div class="c p"><h3>A medida</h3><div class="price">Presupuesto <small>personalizado</small></div><p>Eventos de empresa, despedidas y fiestas temáticas.</p><ul><li>Equipo adaptado</li><li>Dinámicas y juegos</li><li>Reunión previa en la sala</li></ul></div>
-</div>
-</section>
-</div>
+<div class="c"><h3>Cómplice</h3><div class="pr"><span data-en="From €190">Desde 190 €</span> <small data-en="/ event">/ evento</small></div><p data-en="For birthdays and small gatherings.">Para cumpleaños y reuniones pequeñas.</p><ul><li data-en="2 guest animators">2 invitadxs dinamizadores</li><li data-en="Up to 3 hours">Hasta 3 horas</li><li data-en="Up to 40 people">Hasta 40 personas</li></ul></div>
+<div class="c f"><h3 data-en="Full event">Evento total</h3><div class="pr"><span data-en="From €420">Desde 420 €</span> <small data-en="/ event">/ evento</small></div><p data-en="For weddings, anniversaries and large events.">Para bodas, aniversarios y eventos grandes.</p><ul><li data-en="3–4 guest animators">3-4 invitadxs dinamizadores</li><li data-en="Up to 5 hours">Hasta 5 horas</li><li data-en="Coordination with DJ and suppliers">Coordinación con DJ y proveedores</li><li data-en="Key-moments plan">Plan de momentos clave</li></ul></div>
+<div class="c"><h3 data-en="Tailor-made">A medida</h3><div class="pr"><span data-en="Custom quote">Presupuesto personalizado</span></div><p data-en="Corporate events, bachelor/bachelorette parties and themed celebrations.">Eventos de empresa, despedidas y celebraciones temáticas.</p><ul><li data-en="Tailored team">Equipo adaptado</li><li data-en="Activities and games">Dinámicas y juegos</li><li data-en="Pre-event visit to the venue">Reunión previa en la sala</li></ul></div>
+</div></section>
 
-<div class="band"><div class="w"><section>
-<h2>¿Para quién es?</h2>
-<p class="sub" style="margin:0">Bodas · Cumpleaños · Despedidas · Aniversarios · Eventos de empresa · Networking y after-works · Cenas y celebraciones · Cualquier evento en Madrid y alrededores</p>
+<section><h2 data-en="Who is it for?">¿Para quién es?</h2>
+<p class="sub" data-en="Any event in Madrid and surroundings.">Cualquier evento en Madrid y alrededores.</p>
+<div class="g">
+<!-- Fotos: guarda imágenes de licencia abierta en la carpeta img/ con estos nombres. Si falta una, se ve el color de fondo. -->
+<figure class="ph" style="--g:linear-gradient(135deg,#e4457a,#ffb703)"><img src="img/bodas.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-en="Weddings">Bodas</figcaption></figure>
+<figure class="ph" style="--g:linear-gradient(135deg,#7b2cbf,#e4457a)"><img src="img/cumpleanos.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-en="Birthdays">Cumpleaños</figcaption></figure>
+<figure class="ph" style="--g:linear-gradient(135deg,#ff6b9d,#7b2cbf)"><img src="img/despedidas.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-en="Bachelor &amp; bachelorette parties">Despedidas</figcaption></figure>
+<figure class="ph" style="--g:linear-gradient(135deg,#ffb703,#e4457a)"><img src="img/aniversarios.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-en="Anniversaries &amp; celebrations">Aniversarios y celebraciones</figcaption></figure>
+<figure class="ph" style="--g:linear-gradient(135deg,#2a1b2d,#7b2cbf)"><img src="img/empresa.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-en="Corporate events">Eventos de empresa</figcaption></figure>
+<figure class="ph" style="--g:linear-gradient(135deg,#2a1b2d,#e4457a)"><img src="img/afterwork.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-en="Networking &amp; after-works">Networking y after-works</figcaption></figure>
+</div>
+<p class="cr" id="cr"></p></section>
+</div></div>
+
+<div id="v-servicio" data-view="servicio" hidden><div class="w">
+<section><h2 data-en="The service">El servicio</h2>
+<p class="sub" data-en="Choose only what you want: you decide the intensity.">Elige solo lo que quieras: tú decides la intensidad.</p>
+<div class="g">
+<div class="c"><h3 data-en="Matchmaking for kindred spirits">Celestinaje de parejas afines</h3><p data-en="We spot guests with shared interests and introduce them naturally: a game, a toast, a chat at the bar.">Detectamos invitadxs con intereses en común y los presentamos con un pretexto natural: un juego, un brindis, una charla en la barra.</p><em data-en="Only with mutual interest, never pushy. You tell us who not to match.">Solo si hay interés mutuo, sin presionar. Tú nos dices a quién no emparejar.</em></div>
+<div class="c"><h3 data-en="Friendly gossip">Cotilleo cómplice</h3><p data-en="We drop light, funny rumours that spark conversation: “they say the groom’s cousin was the best dancer of his class”.">Lanzamos rumores ligeros y divertidos que dan tema de conversación: «dicen que el primo del novio fue el mejor bailarín de su promoción».</p><em data-en="Always positive and agreed with you. Nothing hurtful, exposing or conflictive.">Siempre positivo y acordado contigo. Nada que hiera, exponga o genere conflicto.</em></div>
+<div class="c"><h3 data-en="Humour and good vibes">Humor y buen rollo</h3><p data-en="Jokes, anecdotes and remarks that lift every circle and break the ice.">Chistes, anécdotas y comentarios que alegran los corrillos y rompen el hielo.</p><em data-en="Tailored to your humour and banned topics. We laugh with people, never at them.">Adaptado a vuestro humor y a los temas vetados. Reímos con la gente, nunca de ella.</em></div>
+<div class="c"><h3 data-en="Nobody left out">Que nadie se quede fuera</h3><p data-en="We include anyone who is alone or shy: small circles, a comfortable role, an easy topic.">Incluimos a quien está solo o es más tímido: corros pequeños, un rol cómodo, un tema fácil.</p><em data-en="Never forced: if someone prefers to watch, they watch.">Sin forzar: quien prefiere observar, observa.</em></div>
+<div class="c"><h3 data-en="Tension radar">Radar de tensión</h3><p data-en="We spot heated conversations (politics, family, alcohol) and defuse them with a change of topic, humour or an excuse to move someone.">Detectamos conversaciones que se calientan (política, familia, alcohol) y las destensamos con un cambio de tema, humor o una excusa para mover a alguien.</p><em data-en="If it’s serious, we discreetly alert whoever you appoint.">Si es algo serio, avisamos discretamente a quien tú designes.</em></div>
+</div></section>
+
+<section><h2 data-en="How we work">Cómo trabajamos</h2><p class="sub"></p>
+<div class="g">
+<div class="c"><div class="n">1</div><h3 data-en="Pre-event meeting (20–30 min)">Reunión previa (20-30 min)</h3><p data-en="We talk about the atmosphere you want, your guests, which groups don’t know each other and where tension might arise.">Hablamos del ambiente que quieres, cómo son tus invitados, qué grupos no se conocen y dónde puede haber tensiones.</p></div>
+<div class="c"><div class="n">2</div><h3 data-en="You choose your menu">Eliges tu menú</h3><p data-en="We pick the services above and their intensity together.">Elegimos contigo los servicios de arriba y su intensidad.</p></div>
+<div class="c"><div class="n">3</div><h3 data-en="Agreed limits">Pacto de límites</h3><p data-en="We agree in writing who not to match, what not to joke about and which gossip is fine.">Fijamos por escrito a quién no emparejar, de qué no bromear y qué cotilleos te parecen bien.</p></div>
+<div class="c"><div class="n">4</div><h3 data-en="Logistics and cover story">Logística y presentación</h3><p data-en="Timings, DJ, catering, contact person and how we introduce ourselves to the other guests.">Horarios, DJ, catering, persona de contacto y cómo nos presentamos al resto de invitados.</p></div>
+<div class="c"><div class="n">5</div><h3 data-en="Proposal">Propuesta</h3><p data-en="We send you a quote the same day with your choices.">Te enviamos el mismo día un presupuesto con lo elegido.</p></div>
+</div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="#contacto" data-en="Get a quote">Pide tu presupuesto</a></p></section>
+</div></div>
+</main>
+
+<div class="contact" id="contacto"><div class="w"><section>
+<h2 data-en="Tell us about your event">Cuéntanos tu evento</h2>
+<p class="sub" data-en="We’ll reply within 24 hours.">Te respondemos en menos de 24 horas.</p>
+<form id="f" novalidate>
+<div><label for="n" data-en="Name">Nombre</label><input id="n" name="name" required></div>
+<div><label for="e" data-en="Your email">Tu correo</label><input id="e" name="email" type="email" required></div>
+<div><label for="ph" data-en="Phone (optional)">Teléfono (opcional)</label><input id="ph" name="phone" type="tel"></div>
+<div><label for="t" data-en="Type of event">Tipo de evento</label><select id="t" name="event"><option data-en="Wedding">Boda</option><option data-en="Birthday">Cumpleaños</option><option data-en="Bachelor/bachelorette party">Despedida</option><option data-en="Anniversary or celebration">Aniversario o celebración</option><option data-en="Corporate event">Evento de empresa</option><option data-en="Networking / after-work">Networking / after-work</option><option data-en="Other">Otro</option></select></div>
+<div><label for="d" data-en="Date and place">Fecha y lugar</label><input id="d" name="where" placeholder="20 de junio, finca en Torrelodones" data-en-ph="June 20, estate in Torrelodones"></div>
+<div><label for="p" data-en="Approximate number of guests">Número aproximado de invitados</label><input id="p" name="guests" type="number" min="1"></div>
+<div><label for="m" data-en="Anything we should know?">¿Algo que debamos saber?</label><textarea id="m" name="message" rows="3"></textarea></div>
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" id="sb" type="submit" data-en="Send request">Enviar solicitud</button>
+</form>
+<div id="st" role="alert"></div>
 </section></div></div>
 
-<div class="w">
-<section id="contacto">
-<h2>Cuéntanos tu evento</h2>
-<p class="sub">Te respondemos en menos de 24 horas.</p>
-<form id="f">
-<div><label for="n">Nombre</label><input id="n" required></div>
-<div><label for="t">Tipo de evento</label><select id="t"><option>Boda</option><option>Cumpleaños</option><option>Despedida</option><option>Evento de empresa</option><option>Networking / after-work</option><option>Otro</option></select></div>
-<div><label for="d">Fecha y lugar</label><input id="d" placeholder="Ej. 20 de junio, finca en Torrelodones"></div>
-<div><label for="p">Número aproximado de invitados</label><input id="p" type="number" min="1"></div>
-<div><label for="m">¿Algo que debamos saber?</label><textarea id="m" rows="3"></textarea></div>
-<button class="btn" type="submit">Enviar solicitud</button>
-</form>
-</section>
-<footer>© Cómplices · Madrid · hola@complices.net · 664 234 926</footer>
-</div>
+<footer>© Cómplices · Madrid · hola@tuscomplices.es · 664 234 926</footer>
 
 <script>
-document.getElementById('f').addEventListener('submit',function(e){
-e.preventDefault();
-var g=function(i){return document.getElementById(i).value};
-var body='Nombre: '+g('n')+'\nEvento: '+g('t')+'\nFecha y lugar: '+g('d')+'\nInvitados: '+g('p')+'\nNotas: '+g('m');
-window.location.href='mailto:hola@complices.net?subject='+encodeURIComponent('Solicitud de presupuesto: '+g('t'))+'&body='+encodeURIComponent(body);
+var MAIL="hola@tuscomplices.es",TEL="664 234 926",lang="es";
+var T={es:{send:"Enviando…",ok:"¡Recibido! Te respondemos en menos de 24 horas.",er:"No se ha podido enviar el mensaje. Inténtalo de nuevo o escríbenos a "+MAIL+" o llama al "+TEL+".",req:"Rellena tu nombre y un correo válido.",title:"Cómplices · Dinamización de eventos en Madrid"},
+en:{send:"Sending…",ok:"Received! We’ll reply within 24 hours.",er:"We couldn’t send your message. Please try again, or write to "+MAIL+" or call "+TEL+".",req:"Please enter your name and a valid email.",title:"Cómplices · Event animation in Madrid"}};
+function setLang(l){
+lang=l;document.documentElement.lang=l;document.title=T[l].title;
+document.querySelectorAll("[data-en]").forEach(function(e){
+if(e._es===undefined)e._es=e.innerHTML;
+e.innerHTML=l==="en"?e.getAttribute("data-en"):e._es;});
+var d=document.getElementById("d");if(d._p===undefined)d._p=d.placeholder;
+d.placeholder=l==="en"?d.getAttribute("data-en-ph"):d._p;
+document.getElementById("lb").textContent=l==="en"?"ES":"EN";
+try{localStorage.setItem("lang",l)}catch(x){}}
+function route(){
+var h=location.hash.replace("#","");
+if(h==="servicio"||h==="inicio"||h===""){
+var v=h==="servicio"?"servicio":"inicio";
+document.querySelectorAll("[data-view]").forEach(function(e){e.hidden=e.getAttribute("data-view")!==v});
+document.querySelectorAll("nav a[data-v]").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-v")===v)});
+if(h)window.scrollTo(0,0);}}
+window.addEventListener("hashchange",route);route();
+document.getElementById("lb").addEventListener("click",function(){setLang(lang==="es"?"en":"es")});
+var sl=null;try{sl=localStorage.getItem("lang")}catch(x){}
+if(sl==="en")setLang("en");
+
+document.getElementById("f").addEventListener("submit",function(ev){
+ev.preventDefault();
+var f=ev.target,st=document.getElementById("st"),sb=document.getElementById("sb");
+function show(c,m){st.className=c;st.textContent=m}
+if(!f.name.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value)){show("er",T[lang].req);return}
+var data={};new FormData(f).forEach(function(v,k){data[k]=v});
+data._subject="Nueva solicitud web · Cómplices";data._template="table";data._captcha="false";
+sb.disabled=true;show("ok",T[lang].send);
+fetch("https://formsubmit.co/ajax/"+MAIL,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)})
+.then(function(r){if(!r.ok)throw new Error("http "+r.status);return r.json()})
+.then(function(j){if(j.success===true||j.success==="true"){show("ok",T[lang].ok);f.reset()}else throw new Error("fail")})
+.catch(function(){show("er",T[lang].er)})
+.then(function(){sb.disabled=false});
 });
 </script>
 </body>
