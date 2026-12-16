@@ -51,6 +51,15 @@ form .btn{justify-self:center}.hp{position:absolute;left:-9999px}
 .rv{margin:0;display:flex;flex-direction:column;gap:16px}.rv blockquote{margin:0;font-style:italic;line-height:1.55}.rv blockquote::before{content:"“";color:var(--ac);font-size:2.2rem;line-height:.5;display:block;margin-bottom:10px;font-style:normal}
 .rv figcaption{display:flex;gap:12px;align-items:center;margin-top:auto}.rv strong{display:block}.rv small{display:block;color:var(--mu)}
 .av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--ac2));overflow:hidden;position:relative;flex:none}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h3.cat{margin:28px 0 12px;font-size:1.05rem;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+.mi{position:relative;display:flex;flex-direction:column;justify-content:flex-start;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;padding-right:46px;transition:box-shadow .15s,border-color .15s}
+.mi:hover{border-color:var(--ac)}.mi[aria-pressed="true"]{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+.mt{display:block;font-weight:700;font-size:1.05rem;margin-bottom:4px}.md,.mc{display:block;color:var(--mu);font-size:.94rem}
+.mc{margin-top:10px;font-size:.86rem;border-top:1px dashed var(--ln);padding-top:8px}
+.ck{position:absolute;top:14px;right:14px;width:24px;height:24px;border-radius:50%;border:2px solid var(--ln);display:grid;place-items:center;color:#fff;font-size:.85rem}
+.mi[aria-pressed="true"] .ck{background:var(--ac);border-color:var(--ac)}.mi[aria-pressed="true"] .ck::after{content:"✓"}
+.pack{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:5;display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--tx);color:var(--bg);border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:520px;margin:20px auto 0;font-weight:600}
+.pack .btn{padding:10px 20px}.pk{background:var(--bg);border:1px dashed var(--ac);border-radius:10px;padding:10px 14px;font-size:.92rem}
 footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 [hidden]{display:none!important}
 </style>
@@ -107,13 +116,34 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <div id="v-servicio" data-view="servicio" hidden><div class="w">
 <section><h2 data-t="el_servicio_2"></h2>
 <p class="sub" data-t="elige_solo_lo_que"></p>
+<h2 id="menu" data-t="menu_titulo"></h2>
+<p class="sub" data-t="menu_sub"></p>
+<h3 class="cat" data-t="cat_ambiente"></h3>
 <div class="g">
-<div class="c"><h3 data-t="celestinaje_de_parejas_afines"></h3><p data-t="detectamos_invitadxs_con_intereses"></p><em data-t="solo_si_hay_interes"></em></div>
-<div class="c"><h3 data-t="cotilleo_complice"></h3><p data-t="lanzamos_rumores_ligeros_y"></p><em data-t="siempre_positivo_y_acordado"></em></div>
-<div class="c"><h3 data-t="humor_y_buen_rollo"></h3><p data-t="chistes_anecdotas_y_comentarios"></p><em data-t="adaptado_a_vuestro_humor"></em></div>
-<div class="c"><h3 data-t="que_nadie_se_quede"></h3><p data-t="incluimos_a_quien_esta"></p><em data-t="sin_forzar_quien_prefiere"></em></div>
-<div class="c"><h3 data-t="radar_de_tension"></h3><p data-t="detectamos_conversaciones_que_se"></p><em data-t="si_es_algo_serio"></em></div>
-</div></section>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="celestinaje_de_parejas_afines"></span><span class="md" data-t="detectamos_invitadxs_con_intereses"></span><span class="mc" data-t="solo_si_hay_interes"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="cotilleo_complice"></span><span class="md" data-t="lanzamos_rumores_ligeros_y"></span><span class="mc" data-t="siempre_positivo_y_acordado"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="humor_y_buen_rollo"></span><span class="md" data-t="chistes_anecdotas_y_comentarios"></span><span class="mc" data-t="adaptado_a_vuestro_humor"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="que_nadie_se_quede"></span><span class="md" data-t="incluimos_a_quien_esta"></span><span class="mc" data-t="sin_forzar_quien_prefiere"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="radar_de_tension"></span><span class="md" data-t="detectamos_conversaciones_que_se"></span><span class="mc" data-t="si_es_algo_serio"></span></button>
+</div>
+<h3 class="cat" data-t="cat_dinamicas"></h3>
+<div class="g">
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_ocultas_t"></span><span class="md" data-t="m_ocultas_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_explicitas_t"></span><span class="md" data-t="m_explicitas_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_dosverdades_t"></span><span class="md" data-t="m_dosverdades_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_bingohumano_t"></span><span class="md" data-t="m_bingohumano_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_mision_t"></span><span class="md" data-t="m_mision_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_gymkana_t"></span><span class="md" data-t="m_gymkana_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_cartas_t"></span><span class="md" data-t="m_cartas_d"></span></button>
+</div>
+<h3 class="cat" data-t="cat_logistica"></h3>
+<div class="g">
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_comida_t"></span><span class="md" data-t="m_comida_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_musica_t"></span><span class="md" data-t="m_musica_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_momentos_t"></span><span class="md" data-t="m_momentos_d"></span></button>
+<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="m_recuerdos_t"></span><span class="md" data-t="m_recuerdos_d"></span></button>
+</div>
+</section>
 
 <section><h2 data-t="como_trabajamos"></h2><p class="sub"></p>
 <div class="g">
@@ -124,6 +154,7 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <div class="c"><div class="n">5</div><h3 data-t="propuesta"></h3><p data-t="te_enviamos_el_mismo"></p></div>
 </div>
 <p style="text-align:center;margin-top:28px"><a class="btn" href="#contacto" data-t="pide_tu_presupuesto_2"></a></p></section>
+<div id="pack" class="pack" hidden><span id="pn"></span><a class="btn" href="#contacto" data-t="paquete_pedir"></a></div>
 </div></div>
 </main>
 
@@ -138,6 +169,8 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <div><label for="d" data-t="fecha_y_lugar"></label><input id="d" name="where" placeholder="20 de junio, finca en Torrelodones" data-tph="ejemplo_fecha"></div>
 <div><label for="p" data-t="numero_aproximado_de_invitados"></label><input id="p" name="guests" type="number" min="1"></div>
 <div><label for="m" data-t="algo_que_debamos_saber"></label><textarea id="m" name="message" rows="3"></textarea></div>
+<div id="pk" class="pk" hidden><b data-t="paquete_form"></b> <span id="pkl"></span></div>
+<input type="hidden" name="servicios" id="sv">
 <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" id="sb" type="submit" data-t="enviar_solicitud"></button>
 </form>
@@ -146,7 +179,6 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 
 <section><div class="w"><h2 data-t="resenas_titulo"></h2>
 <p class="sub" data-t="resenas_sub"></p>
-<!-- <p class="aviso" data-t="resenas_aviso"></p> -->
 <!-- Fotos de clientes: img/cliente1.jpg, cliente2.jpg, cliente3.jpg (solo con su permiso) -->
 <div class="g">
 <figure class="c rv"><blockquote data-t="resena1_texto"></blockquote><figcaption><span class="av"><img src="img/cliente1.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span><strong data-t="resena1_nombre"></strong><small data-t="resena1_detalle"></small></span></figcaption></figure>
@@ -158,6 +190,7 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 
 <script src="textos.js"></script>
 <script>
+if(typeof TEXTOS==="undefined"||typeof CONTACTO==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="background:#fdeaea;color:#7f1d1d;padding:14px;margin:0;font:16px system-ui">⚠ No se pueden leer los textos: revisa textos.js (comillas, comas o llaves).</p>');throw new Error("textos.js")}
 var lang="es";
 function tx(k){var t=TEXTOS[k],s=(t&&(t[lang]||t.es))||"";return s.replace(/\{mail\}/g,CONTACTO.mail).replace(/\{tel\}/g,CONTACTO.tel)}
 function render(){
@@ -165,7 +198,8 @@ document.documentElement.lang=lang;document.title=tx("titulo");
 document.querySelectorAll("[data-t]").forEach(function(e){e.innerHTML=tx(e.getAttribute("data-t"))});
 document.querySelectorAll("[data-tph]").forEach(function(e){e.placeholder=tx(e.getAttribute("data-tph"))});
 document.getElementById("lb").textContent=lang==="en"?"ES":"EN";
-try{localStorage.setItem("lang",lang)}catch(x){}}
+try{localStorage.setItem("lang",lang)}catch(x){}
+pack()}
 function route(){
 var h=location.hash.replace("#","");
 if(h==="servicio"||h==="inicio"||h===""){
@@ -188,10 +222,20 @@ data._subject="Nueva solicitud web · Cómplices";data._template="table";data._c
 sb.disabled=true;show("ok","msg_enviando");
 fetch("https://formsubmit.co/ajax/"+CONTACTO.mail,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)})
 .then(function(r){if(!r.ok)throw new Error("http "+r.status);return r.json()})
-.then(function(j){if(j.success===true||j.success==="true"){show("ok","msg_ok");f.reset()}else throw new Error("fail")})
+.then(function(j){if(j.success===true||j.success==="true"){show("ok","msg_ok");f.reset();pack()}else throw new Error("fail")})
 .catch(function(){show("er","msg_error")})
 .then(function(){sb.disabled=false});
 });
+function pack(){
+var on=document.querySelectorAll(".mi[aria-pressed=true]"),n=on.length,loc=[],es=[];
+on.forEach(function(b){var k=b.querySelector(".mt").getAttribute("data-t");loc.push(tx(k));es.push(TEXTOS[k].es)});
+document.getElementById("pack").hidden=!n;
+document.getElementById("pn").textContent=tx(n===1?"paquete_uno":"paquete_varios").replace("{n}",n);
+document.getElementById("pk").hidden=!n;
+document.getElementById("pkl").textContent=loc.join(" · ");
+document.getElementById("sv").value=es.join(" · ")}
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".mi");if(!b)return;
+b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");pack()});
 </script>
 </body>
 </html>

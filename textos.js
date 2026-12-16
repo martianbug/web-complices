@@ -436,7 +436,10 @@ var TEXTOS = {
     es: "Eventos que se recuerdan por lo bien que lo pasó todo el mundo.",
     en: "Events remembered for how much everyone enjoyed them."
   },
-
+  "resenas_aviso": {
+    es: "Reseñas de ejemplo: sustitúyelas por opiniones reales de clientes (con su permiso) antes de publicar.",
+    en: "Sample reviews: replace them with real client opinions (with their permission) before publishing."
+  },
   "resena1_texto": {
     es: "Mis dos familias no se conocían de nada y acabaron bailando juntas. Yo ni me enteré de que estaban organizando la mezcla: solo disfruté de mi boda.",
     en: "Our two families barely knew each other and ended up dancing together. I never noticed the mixing being organised: I just enjoyed my wedding."
@@ -472,5 +475,131 @@ var TEXTOS = {
   "resena3_detalle": {
     es: "Despedida de soltera · Madrid",
     en: "Bachelorette party · Madrid"
+  },
+
+  /* ---------- Menú: títulos, paquete y nuevos servicios ---------- */
+  "cat_ambiente": {
+    es: "Ambiente y conversación",
+    en: "Atmosphere and conversation"
+  },
+  "cat_dinamicas": {
+    es: "Dinámicas de grupo",
+    en: "Group activities"
+  },
+  "cat_logistica": {
+    es: "Logística y detalles",
+    en: "Logistics and details"
+  },
+  "menu_titulo": {
+    es: "Menú",
+    en: "Menu"
+  },
+  "menu_sub": {
+    es: "Pulsa en lo que te interese y se añade a tu paquete. Tú decides la intensidad de cada cosa.",
+    en: "Tap what you like and it’s added to your package. You decide how intense each one is."
+  },
+  "paquete_uno": {
+    es: "{n} servicio elegido",
+    en: "{n} service selected"
+  },
+  "paquete_varios": {
+    es: "{n} servicios elegidos",
+    en: "{n} services selected"
+  },
+  "paquete_pedir": {
+    es: "Pedir presupuesto",
+    en: "Request a quote"
+  },
+  "paquete_form": {
+    es: "Tu paquete:",
+    en: "Your package:"
+  },
+  "m_ocultas_t": {
+    es: "Dinámicas ocultas",
+    en: "Hidden games"
+  },
+  "m_ocultas_d": {
+    es: "Juegos secretos entre invitados: el vampiro, el beso, roles inventados que hay que descubrir… la fiesta juega sin saber que juega.",
+    en: "Secret games among guests: the vampire, the kiss, made-up roles to uncover… the party plays without knowing it."
+  },
+  "m_explicitas_t": {
+    es: "Dinámicas explícitas",
+    en: "Open games"
+  },
+  "m_explicitas_d": {
+    es: "Un bingo personalizado del cumpleañero o de los novios y juegos para que todo el mundo se conozca.",
+    en: "A personalised bingo about the birthday person or the couple, and games so everyone gets to know each other."
+  },
+  "m_dosverdades_t": {
+    es: "Dos verdades y una mentira",
+    en: "Two truths and a lie"
+  },
+  "m_dosverdades_d": {
+    es: "Un clásico para conocerse: cada invitado cuenta tres cosas de sí y los demás adivinan cuál es falsa.",
+    en: "A classic to get to know each other: each guest shares three things about themselves and the others guess which is false."
+  },
+  "m_bingohumano_t": {
+    es: "Bingo humano",
+    en: "Human bingo"
+  },
+  "m_bingohumano_d": {
+    es: "Cada invitado recibe una tarjeta de «busca a alguien que…» y recorre la sala para completarla, hablando con todos.",
+    en: "Each guest gets a “find someone who…” card and mingles around the room to complete it."
+  },
+  "m_mision_t": {
+    es: "Misión secreta en parejas",
+    en: "Secret mission for pairs"
+  },
+  "m_mision_d": {
+    es: "Unimos a quienes no se conocen con una misión compartida que cumplir durante la fiesta.",
+    en: "We pair up people who don’t know each other with a shared mission to complete during the event."
+  },
+  "m_gymkana_t": {
+    es: "Gymkana y trivia por equipos",
+    en: "Team scavenger hunt and trivia"
+  },
+  "m_gymkana_d": {
+    es: "Retos, pruebas y preguntas sobre los anfitriones en equipos mezclados, para que se mezclen familias y grupos.",
+    en: "Challenges, tests and questions about the hosts in mixed teams, so families and groups blend."
+  },
+  "m_cartas_t": {
+    es: "Cartas de conversación",
+    en: "Conversation cards"
+  },
+  "m_cartas_d": {
+    es: "Preguntas ligeras y profundas en tarjetas por las mesas, para ir más allá del «¿y tú de qué conoces a los novios?».",
+    en: "Light and deep questions on cards around the tables, to go beyond “how do you know the couple?”."
+  },
+  "m_comida_t": {
+    es: "Garantía de comida y bebida",
+    en: "Food and drink guarantee"
+  },
+  "m_comida_d": {
+    es: "Vigilamos que nunca falte comida ni bebida: avisamos a catering y barra a tiempo, antes de que nadie lo note.",
+    en: "We make sure food and drinks never run out: we alert the caterer and bar in time, before anyone notices."
+  },
+  "m_musica_t": {
+    es: "Gestión de la música",
+    en: "Music management"
+  },
+  "m_musica_d": {
+    es: "Playlist colaborativa con tus invitados y selección de la música adecuada para cada momento del evento.",
+    en: "A collaborative playlist with your guests and the right music for every moment of the event."
+  },
+  "m_momentos_t": {
+    es: "Momentos clave y brindis",
+    en: "Key moments and toasts"
+  },
+  "m_momentos_d": {
+    es: "Coordinamos discursos, brindis, tarta y entradas especiales para que ocurran a su hora y sin tiempos muertos.",
+    en: "We coordinate speeches, toasts, cake and special entrances so they happen on time with no dead moments."
+  },
+  "m_recuerdos_t": {
+    es: "Recuerdos compartidos",
+    en: "Shared memories"
+  },
+  "m_recuerdos_d": {
+    es: "Libro de firmas, mural de fotos o un rincón de mensajes: algo que quede del evento.",
+    en: "A guest book, photo wall or message corner: something that lasts beyond the event."
   },
 };
