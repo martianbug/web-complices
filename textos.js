@@ -154,9 +154,9 @@ var TEXTOS = {
     es: "Presupuesto personalizado",
     en: "Custom quote"
   },
-  "eventos_de_empresa_despedidas": {
-    es: "Eventos de empresa, despedidas y celebraciones temáticas.",
-    en: "Corporate events, bachelor/bachelorette parties and themed celebrations."
+  "eventos_de_empresa_y_celebraciones": {
+    es: "Eventos de empresa y celebraciones temáticas.",
+    en: "Corporate events and themed celebrations."
   },
   "equipo_adaptado": {
     es: "Equipo adaptado",
@@ -188,10 +188,6 @@ var TEXTOS = {
     es: "Cumpleaños",
     en: "Birthdays"
   },
-  "despedidas": {
-    es: "Despedidas",
-    en: "Bachelor &amp; bachelorette parties"
-  },
   "aniversarios_y_celebraciones": {
     es: "Aniversarios y celebraciones",
     en: "Anniversaries &amp; celebrations"
@@ -200,9 +196,9 @@ var TEXTOS = {
     es: "Eventos de empresa",
     en: "Corporate events"
   },
-  "networking_y_after_works": {
-    es: "Networking y after-works",
-    en: "Networking &amp; after-works"
+  "networking_y_teambuilding": {
+    es: "Networking y teambuilding",
+    en: "Networking &amp; team building"
   },
 
   /* ---------- El servicio · Opciones ---------- */
@@ -211,8 +207,8 @@ var TEXTOS = {
     en: "The service"
   },
   "elige_solo_lo_que": {
-    es: "Elige solo lo que quieras: tú decides la intensidad.",
-    en: "Choose only what you want: you decide the intensity."
+    es: "Un servicio base en todos los eventos, y extras a tu medida.",
+    en: "A core service in every event, plus extras tailored to you."
   },
   "celestinaje_de_parejas_afines": {
     es: "Celestinaje de parejas afines",
@@ -370,9 +366,9 @@ var TEXTOS = {
     es: "Evento de empresa",
     en: "Corporate event"
   },
-  "networking_after_work": {
-    es: "Networking / after-work",
-    en: "Networking / after-work"
+  "networking_teambuilding": {
+    es: "Networking / teambuilding",
+    en: "Networking / team building"
   },
   "otro": {
     es: "Otro",
@@ -479,40 +475,40 @@ var TEXTOS = {
 
   /* ---------- Menú: títulos, paquete y nuevos servicios ---------- */
   "cat_ambiente": {
-    es: "Ambiente y conversación",
-    en: "Atmosphere and conversation"
+    es: "Servicio base · incluido en todos los eventos",
+    en: "Core service · included in every event"
   },
   "cat_dinamicas": {
-    es: "Dinámicas de grupo",
-    en: "Group activities"
+    es: "Extras · Dinámicas de grupo",
+    en: "Extras · Group activities"
   },
   "cat_logistica": {
-    es: "Logística y detalles",
-    en: "Logistics and details"
+    es: "Extras · Logística y detalles",
+    en: "Extras · Logistics and details"
   },
   "menu_titulo": {
     es: "Menú",
     en: "Menu"
   },
   "menu_sub": {
-    es: "Pulsa en lo que te interese y se añade a tu paquete. Tú decides la intensidad de cada cosa.",
-    en: "Tap what you like and it’s added to your package. You decide how intense each one is."
+    es: "El servicio base va incluido siempre. Pulsa en los extras que te interesen y se añaden a tu paquete.",
+    en: "The core service is always included. Tap the extras you like and they’re added to your package."
   },
   "paquete_uno": {
-    es: "{n} servicio elegido",
-    en: "{n} service selected"
+    es: "{n} extra elegido",
+    en: "{n} extra selected"
   },
   "paquete_varios": {
-    es: "{n} servicios elegidos",
-    en: "{n} services selected"
+    es: "{n} extras elegidos",
+    en: "{n} extras selected"
   },
   "paquete_pedir": {
     es: "Pedir presupuesto",
     en: "Request a quote"
   },
   "paquete_form": {
-    es: "Tu paquete:",
-    en: "Your package:"
+    es: "Tus extras (a concretar en la reunión previa):",
+    en: "Your extras (to be detailed in the preliminary meeting):"
   },
   "m_ocultas_t": {
     es: "Dinámicas ocultas",
@@ -601,5 +597,13 @@ var TEXTOS = {
   "m_recuerdos_d": {
     es: "Libro de firmas, mural de fotos o un rincón de mensajes: algo que quede del evento.",
     en: "A guest book, photo wall or message corner: something that lasts beyond the event."
+  },
+  "incluido": {
+    es: "Incluido",
+    en: "Included"
+  },
+  "menu_personalizado": {
+    es: "<b>Cada evento es personalizado.</b> Antes de cerrar nada hacemos una reunión previa para detallar con precisión cómo se realizará el servicio y qué hace falta para ello. Lo que elijas aquí es un punto de partida.",
+    en: "<b>Every event is tailored.</b> Before anything is agreed we hold a preliminary meeting to detail precisely how the service will be delivered and what is needed. What you pick here is a starting point."
   },
 };

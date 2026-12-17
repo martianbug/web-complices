@@ -60,6 +60,9 @@ h3.cat{margin:28px 0 12px;font-size:1.05rem;color:var(--mu);text-transform:upper
 .mi[aria-pressed="true"] .ck{background:var(--ac);border-color:var(--ac)}.mi[aria-pressed="true"] .ck::after{content:"✓"}
 .pack{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:5;display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--tx);color:var(--bg);border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:520px;margin:20px auto 0;font-weight:600}
 .pack .btn{padding:10px 20px}.pk{background:var(--bg);border:1px dashed var(--ac);border-radius:10px;padding:10px 14px;font-size:.92rem}
+.base{position:relative;border-style:dashed}.base .mt{padding-right:84px}
+.bd{position:absolute;top:14px;right:14px;background:var(--ac2);color:#2a1b2d;font-size:.72rem;font-weight:800;padding:2px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+.nota{background:var(--sf);border:1px solid var(--ln);border-left:4px solid var(--ac);border-radius:10px;padding:12px 16px;margin:0 0 8px;font-size:.95rem}
 footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 [hidden]{display:none!important}
 </style>
@@ -96,7 +99,7 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <div class="g">
 <div class="c"><h3>Cómplice</h3><div class="pr"><span data-t="desde_190"></span> <small data-t="evento"></small></div><p data-t="para_cumpleanos_y_reuniones"></p><ul><li data-t="2_invitadxs_dinamizadores"></li><li data-t="hasta_3_horas"></li><li data-t="hasta_40_personas"></li></ul></div>
 <div class="c f"><h3 data-t="evento_total"></h3><div class="pr"><span data-t="desde_420"></span> <small data-t="evento_2"></small></div><p data-t="para_bodas_aniversarios_y"></p><ul><li data-t="3_4_invitadxs_dinamizadores"></li><li data-t="hasta_5_horas"></li><li data-t="coordinacion_con_dj_y"></li><li data-t="plan_de_momentos_clave"></li></ul></div>
-<div class="c"><h3 data-t="a_medida"></h3><div class="pr"><span data-t="presupuesto_personalizado"></span></div><p data-t="eventos_de_empresa_despedidas"></p><ul><li data-t="equipo_adaptado"></li><li data-t="dinamicas_y_juegos"></li><li data-t="reunion_previa_en_la"></li></ul></div>
+<div class="c"><h3 data-t="a_medida"></h3><div class="pr"><span data-t="presupuesto_personalizado"></span></div><p data-t="eventos_de_empresa_y_celebraciones"></p><ul><li data-t="equipo_adaptado"></li><li data-t="dinamicas_y_juegos"></li><li data-t="reunion_previa_en_la"></li></ul></div>
 </div></section>
 
 <section><h2 data-t="para_quien_es"></h2>
@@ -105,10 +108,9 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <!-- Fotos: guarda imágenes de licencia abierta en la carpeta img/ con estos nombres. Si falta una, se ve el color de fondo. -->
 <figure class="ph" style="--g:linear-gradient(135deg,#e4457a,#ffb703)"><img src="img/bodas.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="bodas"></figcaption></figure>
 <figure class="ph" style="--g:linear-gradient(135deg,#7b2cbf,#e4457a)"><img src="img/cumpleanos.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="cumpleanos"></figcaption></figure>
-<figure class="ph" style="--g:linear-gradient(135deg,#ff6b9d,#7b2cbf)"><img src="img/despedidas.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="despedidas"></figcaption></figure>
 <figure class="ph" style="--g:linear-gradient(135deg,#ffb703,#e4457a)"><img src="img/aniversarios.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="aniversarios_y_celebraciones"></figcaption></figure>
 <figure class="ph" style="--g:linear-gradient(135deg,#2a1b2d,#7b2cbf)"><img src="img/empresa.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="eventos_de_empresa"></figcaption></figure>
-<figure class="ph" style="--g:linear-gradient(135deg,#2a1b2d,#e4457a)"><img src="img/afterwork.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="networking_y_after_works"></figcaption></figure>
+<figure class="ph" style="--g:linear-gradient(135deg,#2a1b2d,#e4457a)"><img src="img/teambuilding.jpg" alt="" loading="lazy" onerror="this.remove()"><figcaption data-t="networking_y_teambuilding"></figcaption></figure>
 </div>
 <p class="cr" id="cr"></p></section>
 </div></div>
@@ -118,13 +120,14 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <p class="sub" data-t="elige_solo_lo_que"></p>
 <h2 id="menu" data-t="menu_titulo"></h2>
 <p class="sub" data-t="menu_sub"></p>
+<p class="nota" data-t="menu_personalizado"></p>
 <h3 class="cat" data-t="cat_ambiente"></h3>
 <div class="g">
-<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="celestinaje_de_parejas_afines"></span><span class="md" data-t="detectamos_invitadxs_con_intereses"></span><span class="mc" data-t="solo_si_hay_interes"></span></button>
-<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="cotilleo_complice"></span><span class="md" data-t="lanzamos_rumores_ligeros_y"></span><span class="mc" data-t="siempre_positivo_y_acordado"></span></button>
-<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="humor_y_buen_rollo"></span><span class="md" data-t="chistes_anecdotas_y_comentarios"></span><span class="mc" data-t="adaptado_a_vuestro_humor"></span></button>
-<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="que_nadie_se_quede"></span><span class="md" data-t="incluimos_a_quien_esta"></span><span class="mc" data-t="sin_forzar_quien_prefiere"></span></button>
-<button type="button" class="c mi" aria-pressed="false"><span class="ck" aria-hidden="true"></span><span class="mt" data-t="radar_de_tension"></span><span class="md" data-t="detectamos_conversaciones_que_se"></span><span class="mc" data-t="si_es_algo_serio"></span></button>
+<div class="c base"><span class="bd" data-t="incluido"></span><span class="mt" data-t="celestinaje_de_parejas_afines"></span><span class="md" data-t="detectamos_invitadxs_con_intereses"></span><span class="mc" data-t="solo_si_hay_interes"></span></div>
+<div class="c base"><span class="bd" data-t="incluido"></span><span class="mt" data-t="cotilleo_complice"></span><span class="md" data-t="lanzamos_rumores_ligeros_y"></span><span class="mc" data-t="siempre_positivo_y_acordado"></span></div>
+<div class="c base"><span class="bd" data-t="incluido"></span><span class="mt" data-t="humor_y_buen_rollo"></span><span class="md" data-t="chistes_anecdotas_y_comentarios"></span><span class="mc" data-t="adaptado_a_vuestro_humor"></span></div>
+<div class="c base"><span class="bd" data-t="incluido"></span><span class="mt" data-t="que_nadie_se_quede"></span><span class="md" data-t="incluimos_a_quien_esta"></span><span class="mc" data-t="sin_forzar_quien_prefiere"></span></div>
+<div class="c base"><span class="bd" data-t="incluido"></span><span class="mt" data-t="radar_de_tension"></span><span class="md" data-t="detectamos_conversaciones_que_se"></span><span class="mc" data-t="si_es_algo_serio"></span></div>
 </div>
 <h3 class="cat" data-t="cat_dinamicas"></h3>
 <div class="g">
@@ -165,7 +168,7 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 <div><label for="n" data-t="nombre"></label><input id="n" name="name" required></div>
 <div><label for="e" data-t="tu_correo"></label><input id="e" name="email" type="email" required></div>
 <div><label for="ph" data-t="telefono_opcional"></label><input id="ph" name="phone" type="tel"></div>
-<div><label for="t" data-t="tipo_de_evento"></label><select id="t" name="event"><option data-t="boda"></option><option data-t="cumpleanos_2"></option><option data-t="despedida"></option><option data-t="aniversario_o_celebracion"></option><option data-t="evento_de_empresa"></option><option data-t="networking_after_work"></option><option data-t="otro"></option></select></div>
+<div><label for="t" data-t="tipo_de_evento"></label><select id="t" name="event"><option data-t="boda"></option><option data-t="cumpleanos_2"></option><option data-t="despedida"></option><option data-t="aniversario_o_celebracion"></option><option data-t="evento_de_empresa"></option><option data-t="networking_teambuilding"></option><option data-t="otro"></option></select></div>
 <div><label for="d" data-t="fecha_y_lugar"></label><input id="d" name="where" placeholder="20 de junio, finca en Torrelodones" data-tph="ejemplo_fecha"></div>
 <div><label for="p" data-t="numero_aproximado_de_invitados"></label><input id="p" name="guests" type="number" min="1"></div>
 <div><label for="m" data-t="algo_que_debamos_saber"></label><textarea id="m" name="message" rows="3"></textarea></div>
@@ -179,6 +182,7 @@ footer{padding:28px 0;color:var(--mu);font-size:.9rem;text-align:center}
 
 <section><div class="w"><h2 data-t="resenas_titulo"></h2>
 <p class="sub" data-t="resenas_sub"></p>
+<p class="aviso" data-t="resenas_aviso"></p>
 <!-- Fotos de clientes: img/cliente1.jpg, cliente2.jpg, cliente3.jpg (solo con su permiso) -->
 <div class="g">
 <figure class="c rv"><blockquote data-t="resena1_texto"></blockquote><figcaption><span class="av"><img src="img/cliente1.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span><strong data-t="resena1_nombre"></strong><small data-t="resena1_detalle"></small></span></figcaption></figure>
